@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 557a55d7dad3b73428c47f6c3cc82efb
+guid: e9ff03bc7ea6b3f4381803beb01ea7a2
 TrueTypeFontImporter:
   externalObjects: {}
   serializedVersion: 4
@@ -9,7 +9,7 @@ TrueTypeFontImporter:
   characterPadding: 1
   includeFontData: 1
   fontNames:
-  - Inter
+  - Noto Sans TC
   fallbackFontReferences: []
   customCharacters: 
   fontRenderingMode: 0
